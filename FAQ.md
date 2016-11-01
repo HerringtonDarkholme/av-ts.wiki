@@ -1,4 +1,4 @@
-## 1. watch scope
+## 1. Watch Scope
 
 Inside watch function type of (this) is Vue if you do not annotate generic parameter. You might either cast it.
 
