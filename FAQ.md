@@ -59,3 +59,13 @@ class V extends Vue {}
 ```
 
 Configuration objects in `Component` is merged with other fields defined in class body and then passed to `Vue.extend`.
+
+## 4. `var num: number = p({type: Number})` does not work
+
+This is TypeScript feature that has no userland fix. You need to manually suppress the warning.
+
+```ts
+var num: number = p<any>({type: Number, default: 123})
+```
+
+More detail [here](https://github.com/HerringtonDarkholme/av-ts/issues/21#issuecomment-263224398)
