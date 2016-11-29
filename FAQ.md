@@ -65,7 +65,8 @@ Configuration objects in `Component` is merged with other fields defined in clas
 This is TypeScript feature that has no userland fix. You need to manually suppress the warning.
 
 ```ts
-var num: number = p<any>({type: Number, default: 123})
+  @Prop show    = p({ type: Boolean, default: false }) as boolean
+  @Prop width   = p({ type: Number, default: DEFAULT_WIDTH }) as number
 ```
 
 More detail [here](https://github.com/HerringtonDarkholme/av-ts/issues/21#issuecomment-263224398)
