@@ -71,7 +71,7 @@ This is TypeScript feature that has no userland fix. You need to manually suppre
 
 More detail [here](https://github.com/HerringtonDarkholme/av-ts/issues/21#issuecomment-263224398)
 
-## 4. arrow function does not work in property.
+## 5. arrow function does not work in property.
 
 ```ts
 @Component
