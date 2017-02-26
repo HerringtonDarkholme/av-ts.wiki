@@ -70,3 +70,21 @@ This is TypeScript feature that has no userland fix. You need to manually suppre
 ```
 
 More detail [here](https://github.com/HerringtonDarkholme/av-ts/issues/21#issuecomment-263224398)
+
+## 4. arrow function does not work in property.
+
+```ts
+@Component
+class Example extends Vue {
+  width = window.innerWidth
+  height = window.innerHeight
+  onResize = () => {
+    this.width = window.innerWidth // won't work
+    this.height = window.innerHeight // won't work
+  }
+}
+```
+
+Arrow function declared in constructor will not work due to ES6 spec. Please use method and Vue will automatically bind it for you. 
+
+More details in https://github.com/vuejs/vue-class-component/issues/67#issuecomment-282538238
